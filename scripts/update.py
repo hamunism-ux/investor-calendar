@@ -50,6 +50,10 @@ def us_date(s):
         except ValueError: pass
     return None
 
+def norm(r):
+    """證交所欄位名可能帶前後空白（例如「主旨 」），統一去掉"""
+    return {str(k).strip(): v for k, v in r.items()} if isinstance(r, dict) else r
+
 def hid(*parts):
     return hashlib.md5("|".join(str(p) for p in parts).encode()).hexdigest()[:10]
 
@@ -60,6 +64,7 @@ def ev(id_, d, c, sym, t, k, u=None, tm=None, n=None, e=None, st="o"):
 def src_twse_holiday():
     out = []
     for r in get_json("https://openapi.twse.com.tw/v1/holidaySchedule/holidaySchedule"):
+        r = norm(r)
         d = roc(r.get("Date")); name = r.get("Name", "").strip(); desc = r.get("Description", "").replace("<br>", "")
         if not d or d < KEEP_FROM: continue
         if "交易" in name and "休" not in desc and "放假" not in desc:
@@ -73,6 +78,7 @@ def src_twse_holiday():
 def src_twse_agm():
     out = []
     for r in get_json("https://openapi.twse.com.tw/v1/opendata/t187ap38_L"):
+        r = norm(r)
         code = str(r.get("公司代號", "")).strip()
         if code not in TW: continue
         typ = r.get("股東常(臨時)會日期-常或臨時", "").strip() or "常會"
@@ -93,6 +99,7 @@ KW_MOPS = re.compile(r"法人說明會|法說|除息|除權|股利|股息|股東
 def src_mops():
     out = []
     for r in get_json("https://openapi.twse.com.tw/v1/opendata/t187ap04_L"):
+        r = norm(r)
         code = str(r.get("公司代號", "")).strip()
         if code not in TW: continue
         subj = (r.get("主旨") or "").strip()
@@ -117,6 +124,7 @@ def src_twse_punish():
     out = []
     data = get_json("https://openapi.twse.com.tw/v1/announcement/punish")
     for r in data:
+        r = norm(r)
         vals = {k: str(v) for k, v in r.items()}
         code = next((v.strip() for k, v in vals.items() if "代號" in k), None)
         if code not in TW: continue

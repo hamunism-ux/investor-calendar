@@ -71,9 +71,9 @@
   .calhead { display: flex; align-items: center; justify-content: space-between; padding: 10px 14px; border-bottom: 1px solid var(--line); }
   .calhead b { font-size: 17px; }
   .calhead button { border: 1px solid var(--line); background: var(--card); color: var(--text); border-radius: 8px; padding: 4px 10px; cursor: pointer; }
-  .grid { display: grid; grid-template-columns: repeat(7, 1fr); }
+  .grid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); }
   .grid .wdh { text-align: center; font-size: 12px; color: var(--muted); padding: 6px 0; border-bottom: 1px solid var(--line); }
-  .cell { min-height: 92px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 4px; font-size: 12px; cursor: pointer; }
+  .cell { min-width: 0; min-height: 92px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 4px; font-size: 12px; cursor: pointer; }
   .cell:nth-child(7n) { border-right: 0; }
   .cell.out { opacity: .35; }
   .cell.today { background: var(--today); }
