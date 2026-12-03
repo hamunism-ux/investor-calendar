@@ -135,7 +135,8 @@
    "st": "o",
    "u": "https://www.nasdaq.com/market-activity/stocks/msft/earnings",
    "n": "Nasdaq 公布；若為預估值，Nasdaq 會在公司正式公告後更新",
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "changed": null
   },
   {
    "id": "nasdaq-earn:TSLA",
@@ -149,7 +150,8 @@
    "st": "o",
    "u": "https://www.nasdaq.com/market-activity/stocks/tsla/earnings",
    "n": "Nasdaq 公布；若為預估值，Nasdaq 會在公司正式公告後更新",
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "changed": null
   },
   {
    "id": "twse-hol:2027-02-01:6c9a213653",
