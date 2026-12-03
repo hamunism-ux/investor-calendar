@@ -1,35 +1,35 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "sources": {
   "twse-hol": {
    "ok": true,
    "n": 29,
-   "at": "2026-12-02"
+   "at": "2026-12-03"
   },
   "twse-agm": {
    "ok": true,
    "n": 0,
-   "at": "2026-12-02"
+   "at": "2026-12-03"
   },
   "mops": {
    "ok": true,
    "n": 0,
-   "at": "2026-12-02"
+   "at": "2026-12-03"
   },
   "twse-punish": {
    "ok": true,
    "n": 0,
-   "at": "2026-12-02"
+   "at": "2026-12-03"
   },
   "nasdaq-earn": {
    "ok": true,
-   "n": 0,
-   "at": "2026-12-02"
+   "n": 2,
+   "at": "2026-12-03"
   },
   "nasdaq-div": {
    "ok": true,
    "n": 4,
-   "at": "2026-12-02"
+   "at": "2026-12-03"
   }
  },
  "events": [
@@ -122,6 +122,34 @@
    "n": "國曆新年開始交易。",
    "added": "2026-11-13",
    "changed": null
+  },
+  {
+   "id": "nasdaq-earn:MSFT",
+   "d": "2027-01-27",
+   "e": null,
+   "c": "us",
+   "sym": "MSFT",
+   "t": "Microsoft（MSFT）財報日",
+   "k": "earnings",
+   "tm": null,
+   "st": "o",
+   "u": "https://www.nasdaq.com/market-activity/stocks/msft/earnings",
+   "n": "Nasdaq 公布；若為預估值，Nasdaq 會在公司正式公告後更新",
+   "added": "2026-12-03"
+  },
+  {
+   "id": "nasdaq-earn:TSLA",
+   "d": "2027-01-27",
+   "e": null,
+   "c": "us",
+   "sym": "TSLA",
+   "t": "Tesla（TSLA）財報日",
+   "k": "earnings",
+   "tm": null,
+   "st": "o",
+   "u": "https://www.nasdaq.com/market-activity/stocks/tsla/earnings",
+   "n": "Nasdaq 公布；若為預估值，Nasdaq 會在公司正式公告後更新",
+   "added": "2026-12-03"
   },
   {
    "id": "twse-hol:2027-02-01:6c9a213653",
