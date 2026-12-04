@@ -1,35 +1,35 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "sources": {
   "twse-hol": {
    "ok": true,
    "n": 29,
-   "at": "2026-12-03"
+   "at": "2026-12-04"
   },
   "twse-agm": {
    "ok": true,
    "n": 0,
-   "at": "2026-12-03"
+   "at": "2026-12-04"
   },
   "mops": {
    "ok": true,
    "n": 0,
-   "at": "2026-12-03"
+   "at": "2026-12-04"
   },
   "twse-punish": {
    "ok": true,
    "n": 0,
-   "at": "2026-12-03"
+   "at": "2026-12-04"
   },
   "nasdaq-earn": {
    "ok": true,
    "n": 2,
-   "at": "2026-12-03"
+   "at": "2026-12-04"
   },
   "nasdaq-div": {
    "ok": true,
-   "n": 4,
-   "at": "2026-12-03"
+   "n": 5,
+   "at": "2026-12-04"
   }
  },
  "events": [
@@ -317,6 +317,20 @@
    "n": "農曆春節後開始交易。",
    "added": "2026-11-13",
    "changed": null
+  },
+  {
+   "id": "nasdaq-div:MSFT:2027-02-18",
+   "d": "2027-02-18",
+   "e": null,
+   "c": "us",
+   "sym": "MSFT",
+   "t": "Microsoft（MSFT）除息日",
+   "k": "dividend",
+   "tm": null,
+   "st": "o",
+   "u": "https://www.nasdaq.com/market-activity/stocks/msft/dividend-history",
+   "n": "每股 $0.98；發放 2027-03-11",
+   "added": "2026-12-04"
   },
   {
    "id": "twse-hol:2027-02-28:e23a451244",
