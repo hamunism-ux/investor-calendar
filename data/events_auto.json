@@ -330,7 +330,8 @@
    "st": "o",
    "u": "https://www.nasdaq.com/market-activity/stocks/msft/dividend-history",
    "n": "每股 $0.98；發放 2027-03-11",
-   "added": "2026-12-04"
+   "added": "2026-12-04",
+   "changed": null
   },
   {
    "id": "twse-hol:2027-02-28:e23a451244",
