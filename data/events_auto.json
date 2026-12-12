@@ -1,35 +1,35 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "sources": {
   "twse-hol": {
    "ok": true,
    "n": 29,
-   "at": "2026-12-11"
+   "at": "2026-12-12"
   },
   "twse-agm": {
    "ok": true,
    "n": 0,
-   "at": "2026-12-11"
+   "at": "2026-12-12"
   },
   "mops": {
    "ok": true,
    "n": 2,
-   "at": "2026-12-11"
+   "at": "2026-12-12"
   },
   "twse-punish": {
    "ok": true,
    "n": 0,
-   "at": "2026-12-11"
+   "at": "2026-12-12"
   },
   "nasdaq-earn": {
    "ok": true,
-   "n": 3,
-   "at": "2026-12-11"
+   "n": 5,
+   "at": "2026-12-12"
   },
   "nasdaq-div": {
    "ok": true,
    "n": 5,
-   "at": "2026-12-11"
+   "at": "2026-12-12"
   }
  },
  "events": [
@@ -242,6 +242,34 @@
    "n": null,
    "added": "2026-11-13",
    "changed": null
+  },
+  {
+   "id": "nasdaq-earn:AAPL",
+   "d": "2027-02-04",
+   "e": null,
+   "c": "us",
+   "sym": "AAPL",
+   "t": "Apple（AAPL）財報日",
+   "k": "earnings",
+   "tm": null,
+   "st": "o",
+   "u": "https://www.nasdaq.com/market-activity/stocks/aapl/earnings",
+   "n": "Nasdaq 公布；若為預估值，Nasdaq 會在公司正式公告後更新",
+   "added": "2026-12-12"
+  },
+  {
+   "id": "nasdaq-earn:MSTR",
+   "d": "2027-02-04",
+   "e": null,
+   "c": "us",
+   "sym": "MSTR",
+   "t": "Strategy（MSTR）財報日",
+   "k": "earnings",
+   "tm": null,
+   "st": "o",
+   "u": "https://www.nasdaq.com/market-activity/stocks/mstr/earnings",
+   "n": "Nasdaq 公布；若為預估值，Nasdaq 會在公司正式公告後更新",
+   "added": "2026-12-12"
   },
   {
    "id": "twse-hol:2027-02-04:47f395d38c",
