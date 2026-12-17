@@ -22,14 +22,16 @@
    "at": "2026-12-17"
   },
   "nasdaq-earn": {
-   "ok": true,
+   "ok": false,
    "n": 5,
-   "at": "2026-12-17"
+   "at": "2026-12-17",
+   "error": "GOOGL: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=40); AAPL: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=40); MSFT: HTT"
   },
   "nasdaq-div": {
-   "ok": true,
+   "ok": false,
    "n": 5,
-   "at": "2026-12-17"
+   "at": "2026-12-17",
+   "error": "GOOGL: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=40); AAPL: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=40); MSFT: HTT"
   }
  },
  "events": [
@@ -135,7 +137,8 @@
    "st": "o",
    "u": "https://mops.twse.com.tw/mops/web/t05sr01_1",
    "n": "1.股東常會日期:115/12/16 2.重要決議事項一、盈餘分配或盈虧撥補:不適用。 3.重要決議事項二、章程修訂:不適用。 4.重要決議事項三、營業報告書及財務報表:不適用。 5.重要決議事項四、董監事選舉: 完成董事改選，選出四席董事分別為：莊瑞萍、Rose Castanares、 方淑華、黃仁昭，董事無異動。 …",
-   "added": "2026-12-17"
+   "added": "2026-12-17",
+   "changed": null
   },
   {
    "id": "twse-hol:2027-01-01:cf7b7982db",
