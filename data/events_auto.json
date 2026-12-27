@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "sources": {
   "twse-hol": {
    "ok": true,
    "n": 29,
-   "at": "2026-12-26"
+   "at": "2026-12-27"
   },
   "twse-agm": {
    "ok": true,
    "n": 0,
-   "at": "2026-12-26"
+   "at": "2026-12-27"
   },
   "mops": {
    "ok": true,
    "n": 4,
-   "at": "2026-12-26"
+   "at": "2026-12-27"
   },
   "twse-punish": {
    "ok": true,
    "n": 0,
-   "at": "2026-12-26"
+   "at": "2026-12-27"
   },
   "nasdaq-earn": {
    "ok": false,
