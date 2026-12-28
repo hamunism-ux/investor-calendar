@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "sources": {
   "twse-hol": {
    "ok": true,
    "n": 29,
-   "at": "2026-12-27"
+   "at": "2026-12-28"
   },
   "twse-agm": {
    "ok": true,
    "n": 0,
-   "at": "2026-12-27"
+   "at": "2026-12-28"
   },
   "mops": {
    "ok": true,
    "n": 4,
-   "at": "2026-12-27"
+   "at": "2026-12-28"
   },
   "twse-punish": {
    "ok": true,
    "n": 0,
-   "at": "2026-12-27"
+   "at": "2026-12-28"
   },
   "nasdaq-earn": {
    "ok": false,
@@ -29,27 +29,12 @@
   },
   "nasdaq-div": {
    "ok": false,
-   "n": 5,
+   "n": 4,
    "at": "2026-12-17",
    "error": "GOOGL: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=40); AAPL: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=40); MSFT: HTT"
   }
  },
  "events": [
-  {
-   "id": "nasdaq-div:AAPL:2026-11-12",
-   "d": "2026-11-12",
-   "e": null,
-   "c": "us",
-   "sym": "AAPL",
-   "t": "Apple（AAPL）除息日",
-   "k": "dividend",
-   "tm": null,
-   "st": "o",
-   "u": "https://www.nasdaq.com/market-activity/stocks/aapl/dividend-history",
-   "n": "每股 $0.27；發放 2026-11-16",
-   "added": "2026-11-05",
-   "changed": null
-  },
   {
    "id": "nasdaq-div:MSFT:2026-11-19",
    "d": "2026-11-19",
