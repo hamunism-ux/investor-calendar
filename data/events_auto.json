@@ -1,25 +1,25 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "sources": {
   "twse-hol": {
    "ok": true,
    "n": 29,
-   "at": "2027-01-01"
+   "at": "2027-01-02"
   },
   "twse-agm": {
    "ok": true,
    "n": 0,
-   "at": "2027-01-01"
+   "at": "2027-01-02"
   },
   "mops": {
    "ok": true,
    "n": 5,
-   "at": "2027-01-01"
+   "at": "2027-01-02"
   },
   "twse-punish": {
    "ok": true,
    "n": 0,
-   "at": "2027-01-01"
+   "at": "2027-01-02"
   },
   "nasdaq-earn": {
    "ok": false,
